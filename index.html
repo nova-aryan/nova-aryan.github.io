@@ -1,53 +1,64 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Nova // Aryan Jaiswal</title>
-  <meta name="author" content="Aryan Jaiswal">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css" integrity="sha384-KA6wR/X5RY4zFAHpv/CnoG2UW1uogYfdnP67Uv7eULvTveboZJg0qUpmJZb5VqzN" crossorigin="anonymous">
-  <link href="https://fonts.googleapis.com/css?family=Righteous|Ubuntu+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-  <!-- stylesheets -->
-  <link rel="stylesheet" href="./main.css" type="text/css">
-  <link rel="stylesheet" href="./glich.css" type="text/css">
-  <!-- Favicons -->
-  <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
-  <link rel="manifest" href="./favicon/site.webmanifest">
-  <link rel="mask-icon" href="./favicon/safari-pinned-tab.svg" color="#5bbad5"> 
-  <meta name="msapplication-TileColor" content="#da532c">
-  <meta name="theme-color" content="#ffffff">
-
-  </head>
-  <body>
-  <canvas></canvas>
-  <div class="container">
-    <div class="center">
-      <div class="row d-flex flex-wrap align-items-center">
-        <div class="col-md-5">
-          <img class="image img-fluid" src="./nova.gif" alt="Nova">
-        </div>
-        <div class="col-md">
-          <h1 id="heading"  class="glitch" data-text="Nova">Nova</h1>
-          <p id="me" class="glitch" data-text="Aryan Jaiswal">Aryan Jaiswal</p>
-          <p id="red" class="glitch" > $> OSCP+ | Bug Hunter | CTF Player </p>
-          <a class="link1" href="https://twitter.com/aryan351985/" data-toggle="tooltip" data-placement="bottom" title="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
-          <a class="link1" href="https://www.linkedin.com/in/aryan-jaiswal-57b42a218/" data-toggle="tooltip" data-placement="bottom" title="Linkedin" target="_blank"><i class="fab fa-linkedin"></i></a>
-          <a class="link1" href="https://github.com/nova-aryan/" data-toggle="tooltip" data-placement="bottom" title="Github" target="_blank"><i class="fab fa-github"></i></a>
-          <a class="link1" href="https://github.com/nova-aryan/unauth-curl-purge/" data-toggle="tooltip" data-placement="bottom" title="Blog" target="_blank"><i class="fab fa-blogger"></i></a>
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <title>Nova — Aryan Jaiswal | Security Research</title><meta name="description" content="Field notes on digital forensics, steganography, and Active Directory from Aryan Jaiswal, an OSCP+ bug hunter and CTF player.">
+  <meta property="og:title" content="Nova — Aryan Jaiswal | Security Research"><meta property="og:description" content="Field notes on digital forensics, steganography, and Active Directory from Aryan Jaiswal, an OSCP+ bug hunter and CTF player.">
+  <meta property="og:type" content="website"><meta property="og:url" content="https://nova-aryan.github.io/">
+  <meta property="og:image" content="https://nova-aryan.github.io/media/nova-1536.webp">
+  <link rel="icon" type="image/png" href="media/monogram.png">
+  <link rel="preload" href="media/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="main.css">
+</head><body><a class="skip" href="#main">Skip to content</a><div id="top"></div><header class="topbar"><div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Nova home"><span class="monogram" aria-hidden="true"></span><span>NOVA<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#notes">Field notes</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="github-link" aria-label="GitHub profile" href="https://github.com/nova-aryan"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .9A11.1 11.1 0 0 0 8.5 22.5c.55.1.76-.24.76-.53v-2.08c-3.1.68-3.75-1.32-3.75-1.32-.5-1.3-1.23-1.65-1.23-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.7 1.15 1.7 1.15 1 1.7 2.61 1.21 3.25.92.1-.72.4-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.23 1.15-3.02-.12-.29-.5-1.43.11-2.97 0 0 .94-.3 3.06 1.14a10.7 10.7 0 0 1 5.56 0c2.13-1.44 3.07-1.14 3.07-1.14.61 1.54.23 2.68.11 2.97.72.79 1.15 1.8 1.15 3.02 0 4.3-2.61 5.24-5.1 5.52.4.35.76 1.03.76 2.06v3.11c0 .3.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
+  </div></header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="portrait" src="media/nova-1536.webp" srcset="media/nova-768.webp 768w, media/nova-1536.webp 1536w" sizes="(max-width: 650px) 145vw, 77vw" width="1536" height="1024" alt="" fetchpriority="high">
+      <div class="hero-shade"></div><div class="hero-reticle" aria-hidden="true"><i class="corner tr"></i><i class="corner br"></i><i class="ruler"></i></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="slash-mark" aria-hidden="true">//</span>Security researcher</p>
+          <h1 id="hero-title">NOVA<span>.</span></h1>
+          <p class="roles">Bug hunter <b>/</b> CTF player <b>/</b> OSCP+</p>
+          <p class="intro">I’m Aryan Jaiswal. These are my field notes from security labs, bug hunting, and the CTF challenges I build.</p>
+          <div class="actions"><a class="button primary" href="#notes"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a1 1 0 0 1 1-1h5l2 3h9a1 1 0 0 1 1 1v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/><path d="M3 9h18"/></svg>Explore field notes</a>
+          <button class="button secondary" type="button" id="open-terminal" hidden><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6 6-6 6m9 0h8"/></svg>Open terminal</button></div>
         </div>
       </div>
-    </div>
-  </div>
-
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-  <div id="badge">
-    <script src="https://tryhackme.com/badge/532193"></script>
-  <script src="./matrix.js"></script>
-</div>
-  </body>
-</html>
+    </section>
+    <section class="notes section wrap" id="notes" aria-labelledby="notes-title">
+      <div class="section-heading"><div><p class="eyebrow"><span class="slash-mark" aria-hidden="true">//</span>Research archive</p><h2 id="notes-title">Field notes<span>.</span></h2></div>
+        <a class="inline-link" href="writeups/index.html"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Browse archive</a></div>
+      <div class="cards"><a class="card" href="writeups/ht-voleur.html">
+      <div class="art voleur"><img src="media/voleur.webp" alt="" width="480" height="225" loading="lazy"><i class="corner tl"></i><i class="corner br"></i></div>
+      <div class="card-text"><span class="category">Hack The Box</span>
+      <div class="card-title"><h3>Voleur</h3><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><p>Reading the service map of a Windows domain controller.</p></div>
+    </a><a class="card" href="https://github.com/nova-aryan/forensic-chall">
+      <div class="art sound-of-secrets"><img src="media/sound-of-secrets.webp" alt="" width="480" height="225" loading="lazy"><i class="corner tl"></i><i class="corner br"></i></div>
+      <div class="card-text"><span class="category">Audio forensics</span>
+      <div class="card-title"><h3>Sound of Secrets</h3><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><p>A CTF challenge I built around a message hidden in an audio recording.</p></div>
+    </a><a class="card" href="https://github.com/nova-aryan/stegno-chall">
+      <div class="art hidden-digits"><img src="media/hidden-digits.webp" alt="" width="480" height="225" loading="lazy"><i class="corner tl"></i><i class="corner br"></i></div>
+      <div class="card-text"><span class="category">Steganography</span>
+      <div class="card-title"><h3>Hidden Digits</h3><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><p>A familiar painting carries a second message in the image file.</p></div>
+    </a></div>
+    </section>
+    <section class="profile-section" id="about" aria-labelledby="about-title"><div class="wrap profile-grid">
+      <div><p class="eyebrow"><span class="slash-mark" aria-hidden="true">//</span>Operator profile</p><h2 id="about-title">Behind the alias<span>.</span></h2>
+      <p>I’m Aryan, a security researcher based in India. I work on web application security and source code review. Under the name Nova, I also design CTF challenges that turn ordinary files into puzzles.</p>
+      <div class="profile-links"><a href="https://app.hackthebox.com/profile/679092">Hack The Box</a><a href="https://tryhackme.com/p/NovA">TryHackMe</a></div></div>
+      <dl class="spec"><div><dt>Alias</dt><dd>Nova</dd></div><div><dt>Certification</dt><dd>OSCP+</dd></div><div><dt>Research focus</dt><dd>Web application security</dd></div><div><dt>Challenge design</dt><dd>Forensics &amp; steganography</dd></div></dl>
+    </div></section>
+    <section class="contact section wrap" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow"><span class="slash-mark" aria-hidden="true">//</span>Contact</p><h2 id="contact-title">Get in touch<span>.</span></h2></div>
+      <div class="contact-links"><a class="button primary" href="mailto:aryan351985@gmail.com"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg>Email Aryan</a>
+      <a href="https://www.linkedin.com/in/aryan-jaiswal-57b42a218/">LinkedIn</a><a href="https://twitter.com/aryan351985/">X / Twitter</a></div>
+    </section>
+  </main><footer class="footer"><div class="wrap footer-inner"><a class="brand" href="./" aria-label="Nova home"><span class="monogram" aria-hidden="true"></span><span>NOVA<span class="brand-dot">.</span></span></a><span>Aryan Jaiswal</span><a href="#top">Back to top</a></div></footer>
+  <dialog id="terminal" aria-labelledby="terminal-title"><div class="terminal-bar"><span id="terminal-title"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6 6-6 6m9 0h8"/></svg> Nova terminal</span><button type="button" class="close" aria-label="Close terminal"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="terminal-body"><p class="terminal-help">Type <strong>help</strong> for commands. Press <kbd>Esc</kbd> to close.</p>
+    <div id="terminal-output" role="log" aria-label="Terminal output" aria-live="polite" aria-relevant="additions"></div>
+    <form id="terminal-form"><label for="command">nova<span>@</span>local ~ $</label><input id="command" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" aria-label="Terminal command" maxlength="180"><button class="run" type="submit">Run</button></form></div>
+  </dialog><script src="site.js" defer></script></body></html>
